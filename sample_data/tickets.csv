@@ -1,0 +1,421 @@
+ticket_id,created,resolved,priority,category,channel,assigned_to,first_contact_resolution,summary
+INC100108,2026-09-07 07:29,2026-09-07 22:53,P3,Password / Account Lockout,Email,Agent D,No,Locked out after password change
+INC100392,2026-09-07 08:33,2026-09-07 08:57,P3,Password / Account Lockout,Phone,Agent B,Yes,MFA prompt not arriving
+INC100369,2026-09-07 17:41,2026-09-08 13:57,P3,Software,Email,Agent D,No,Spreadsheet app crashes on open
+INC100232,2026-09-08 08:17,2026-09-17 20:15,P4,Software,Portal,Agent C,No,Spreadsheet app crashes on open
+INC100113,2026-09-08 15:07,2026-09-09 10:15,P3,Software,Portal,Agent D,No,VPN client error 809
+INC100120,2026-09-09 08:32,2026-09-09 10:18,P2,Hardware,Chat,Agent A,No,Docking station not charging
+INC100048,2026-09-09 09:51,,P4,Hardware,Portal,Agent B,,Second monitor not detected
+INC100025,2026-09-09 10:40,2026-09-09 21:36,P3,Password / Account Lockout,Email,Agent C,No,"Password expired, cannot sign in"
+INC100288,2026-09-09 10:43,2026-09-11 04:56,P4,Access Request,Portal,Agent A,No,Need access to shared drive
+INC100045,2026-09-09 11:55,2026-09-09 21:49,P2,Hardware,Chat,Agent D,No,Second monitor not detected
+INC100206,2026-09-09 12:28,2026-09-10 08:26,P3,Password / Account Lockout,Portal,Agent B,No,"Password expired, cannot sign in"
+INC100089,2026-09-09 14:27,2026-09-09 18:59,P2,Hardware,Portal,Agent A,No,Docking station not charging
+INC100184,2026-09-09 16:38,2026-09-10 10:21,P3,Network,Portal,Agent A,No,Wi-Fi drops in conference room
+INC100387,2026-09-10 14:42,2026-09-11 12:30,P4,Password / Account Lockout,Portal,Agent D,No,Locked out after password change
+INC100174,2026-09-10 16:34,2026-09-12 00:50,P3,Access Request,Portal,Agent B,No,Request access to reporting tool
+INC100262,2026-09-11 07:13,2026-09-11 15:08,P3,Password / Account Lockout,Portal,Agent A,No,MFA prompt not arriving
+INC100302,2026-09-11 15:41,2026-09-13 10:29,P3,Access Request,Email,Agent D,No,Need access to shared drive
+INC100389,2026-09-11 15:55,2026-09-12 11:37,P3,Hardware,Email,Agent D,No,Laptop will not power on
+INC100121,2026-09-11 16:11,2026-09-12 12:30,P3,Software,Chat,Agent D,No,Spreadsheet app crashes on open
+INC100214,2026-09-11 16:39,2026-09-12 02:36,P3,Network,Email,Agent D,No,Slow connection on floor 3
+INC100406,2026-09-12 07:33,2026-09-12 08:05,P4,Password / Account Lockout,Chat,Agent C,Yes,MFA prompt not arriving
+INC100401,2026-09-12 08:33,2026-09-12 23:22,P3,Software,Portal,Agent D,No,VPN client error 809
+INC100085,2026-09-12 11:33,2026-09-14 15:56,P3,Printing,Portal,Agent A,No,Printer offline
+INC100281,2026-09-12 13:11,2026-09-12 13:58,P2,Software,Email,Agent A,No,Install PDF editor
+INC100253,2026-09-13 07:36,2026-09-13 22:02,P3,Access Request,Portal,Agent B,No,Request access to reporting tool
+INC100388,2026-09-13 07:53,2026-09-16 07:11,P4,Hardware,Email,Agent A,No,Docking station not charging
+INC100339,2026-09-13 12:40,2026-09-14 09:27,P2,Printing,Email,Agent D,No,Print jobs stuck in queue
+INC100268,2026-09-13 16:42,2026-09-14 10:05,P3,Software,Portal,Agent D,No,Spreadsheet app crashes on open
+INC100416,2026-09-14 10:04,2026-09-15 18:24,P3,Network,Chat,Agent B,No,Wi-Fi drops in conference room
+INC100002,2026-09-14 13:51,2026-09-14 23:14,P2,Password / Account Lockout,Portal,Agent A,No,MFA prompt not arriving
+INC100100,2026-09-14 14:06,2026-09-14 22:11,P3,Access Request,Portal,Agent D,No,Add user to distribution list
+INC100177,2026-09-14 17:20,2026-09-14 17:37,P3,Access Request,Phone,Agent B,Yes,Need access to shared drive
+INC100257,2026-09-14 17:24,2026-09-15 07:49,P3,Hardware,Chat,Agent C,No,Laptop will not power on
+INC100337,2026-09-15 07:32,2026-09-18 02:39,P4,Access Request,Email,Agent B,No,Request access to reporting tool
+INC100123,2026-09-15 08:03,2026-09-15 21:50,P3,Software,Portal,Agent C,No,Spreadsheet app crashes on open
+INC100179,2026-09-15 12:21,2026-09-16 16:01,P4,Software,Email,Agent A,No,Install PDF editor
+INC100128,2026-09-15 13:49,2026-09-18 07:54,P4,Network,Portal,Agent D,No,Cannot reach intranet site
+INC100040,2026-09-15 17:34,2026-09-15 18:04,P3,Access Request,Phone,Agent B,Yes,Request access to reporting tool
+INC100058,2026-09-15 17:38,2026-09-16 21:45,P4,Password / Account Lockout,Portal,Agent C,No,"Password expired, cannot sign in"
+INC100335,2026-09-16 10:03,2026-09-16 17:38,P3,Password / Account Lockout,Email,Agent A,No,MFA prompt not arriving
+INC100307,2026-09-17 09:17,2026-09-18 12:24,P3,Software,Portal,Agent A,No,Install PDF editor
+INC100264,2026-09-17 12:40,2026-09-18 05:24,P3,Access Request,Portal,Agent C,No,Add user to distribution list
+INC100390,2026-09-17 17:33,2026-09-18 14:25,P3,Software,Chat,Agent A,No,Spreadsheet app crashes on open
+INC100275,2026-09-18 07:51,2026-09-18 18:15,P3,Network,Portal,Agent A,No,Wi-Fi drops in conference room
+INC100320,2026-09-18 10:18,2026-09-19 03:44,P3,Hardware,Email,Agent C,No,Laptop will not power on
+INC100110,2026-09-18 12:10,2026-09-20 00:09,P3,Hardware,Portal,Agent A,No,Laptop will not power on
+INC100015,2026-09-19 08:25,2026-09-19 18:40,P3,Printing,Portal,Agent C,No,Print jobs stuck in queue
+INC100420,2026-09-19 11:20,2026-09-20 02:18,P3,Hardware,Email,Agent C,No,Second monitor not detected
+INC100067,2026-09-19 15:30,2026-09-19 22:02,P2,Printing,Phone,Agent B,No,Print jobs stuck in queue
+INC100157,2026-09-19 17:11,2026-09-19 23:33,P3,Software,Email,Agent B,No,Spreadsheet app crashes on open
+INC100397,2026-09-20 07:01,2026-09-20 19:45,P3,Network,Email,Agent B,No,Wi-Fi drops in conference room
+INC100168,2026-09-20 07:10,2026-09-20 20:22,P2,Password / Account Lockout,Chat,Agent D,No,"Password expired, cannot sign in"
+INC100132,2026-09-20 10:38,2026-09-21 09:25,P3,Software,Portal,Agent B,No,Install PDF editor
+INC100090,2026-09-20 11:41,2026-09-22 03:24,P3,Access Request,Portal,Agent C,No,Request access to reporting tool
+INC100192,2026-09-20 12:17,2026-09-21 10:44,P4,Hardware,Portal,Agent C,No,Docking station not charging
+INC100165,2026-09-20 13:20,2026-09-21 05:42,P4,Access Request,Email,Agent C,No,Need access to shared drive
+INC100326,2026-09-20 14:45,2026-09-21 01:43,P3,Password / Account Lockout,Email,Agent C,No,"Password expired, cannot sign in"
+INC100114,2026-09-21 11:04,2026-09-22 04:03,P3,Password / Account Lockout,Chat,Agent D,No,MFA prompt not arriving
+INC100394,2026-09-21 11:10,2026-09-22 21:47,P4,Access Request,Portal,Agent A,No,Need access to shared drive
+INC100196,2026-09-21 11:31,2026-09-22 00:49,P3,Password / Account Lockout,Email,Agent B,No,MFA prompt not arriving
+INC100234,2026-09-21 12:29,2026-09-22 01:42,P3,Software,Portal,Agent B,No,Install PDF editor
+INC100136,2026-09-22 08:28,2026-09-22 16:17,P3,Access Request,Email,Agent B,No,Request access to reporting tool
+INC100096,2026-09-22 10:19,2026-09-24 03:18,P4,Password / Account Lockout,Portal,Agent B,No,Locked out after password change
+INC100172,2026-09-22 11:53,2026-09-23 06:19,P3,Access Request,Portal,Agent D,No,Request access to reporting tool
+INC100355,2026-09-22 16:29,2026-09-25 05:39,P4,Access Request,Portal,Agent A,No,Request access to reporting tool
+INC100325,2026-09-23 08:46,2026-09-24 08:12,P3,Printing,Email,Agent B,No,Printer offline
+INC100330,2026-09-23 11:35,2026-09-24 18:22,P3,Network,Email,Agent A,No,Cannot reach intranet site
+INC100311,2026-09-23 13:53,2026-09-24 17:13,P3,Printing,Phone,Agent C,No,Scan to email not working
+INC100230,2026-09-23 14:16,2026-09-26 03:41,P4,Software,Chat,Agent B,No,Install PDF editor
+INC100209,2026-09-23 16:28,2026-09-30 01:13,P4,Network,Email,Agent D,No,Slow connection on floor 3
+INC100221,2026-09-23 16:45,2026-09-23 16:55,P2,Password / Account Lockout,Phone,Agent D,Yes,"Password expired, cannot sign in"
+INC100041,2026-09-23 17:54,2026-09-28 09:19,P4,Password / Account Lockout,Chat,Agent D,No,MFA prompt not arriving
+INC100170,2026-09-24 11:27,2026-09-24 14:13,P1,Hardware,Portal,Agent A,No,Laptop will not power on
+INC100399,2026-09-24 11:45,2026-09-26 09:17,P4,Software,Phone,Agent D,No,VPN client error 809
+INC100348,2026-09-24 12:16,2026-09-25 02:24,P3,Access Request,Portal,Agent B,No,Add user to distribution list
+INC100153,2026-09-24 13:41,2026-09-25 02:56,P3,Hardware,Phone,Agent B,No,Second monitor not detected
+INC100071,2026-09-25 07:54,2026-09-25 17:52,P4,Software,Portal,Agent D,No,Spreadsheet app crashes on open
+INC100316,2026-09-25 08:02,2026-09-25 12:17,P1,Hardware,Email,Agent B,No,Docking station not charging
+INC100305,2026-09-25 09:03,2026-09-26 17:41,P4,Password / Account Lockout,Portal,Agent B,No,Locked out after password change
+INC100233,2026-09-25 09:12,2026-09-27 00:09,P3,Software,Portal,Agent B,No,Install PDF editor
+INC100021,2026-09-25 10:33,2026-09-25 21:11,P3,Access Request,Email,Agent A,No,Request access to reporting tool
+INC100258,2026-09-25 10:48,2026-09-25 15:07,P2,Hardware,Phone,Agent C,No,Docking station not charging
+INC100062,2026-09-25 12:42,2026-09-26 00:41,P3,Printing,Portal,Agent A,No,Scan to email not working
+INC100250,2026-09-26 07:30,2026-09-28 03:44,P4,Password / Account Lockout,Chat,Agent D,No,"Password expired, cannot sign in"
+INC100127,2026-09-26 09:10,2026-09-28 17:32,P3,Password / Account Lockout,Portal,Agent C,No,"Password expired, cannot sign in"
+INC100224,2026-09-26 10:23,2026-09-26 11:12,P4,Password / Account Lockout,Phone,Agent C,Yes,"Password expired, cannot sign in"
+INC100315,2026-09-26 10:54,2026-09-26 18:50,P2,Access Request,Email,Agent A,No,Need access to shared drive
+INC100063,2026-09-26 11:00,2026-09-28 00:01,P3,Software,Portal,Agent B,No,Install PDF editor
+INC100131,2026-09-26 12:11,2026-09-27 17:36,P4,Access Request,Portal,Agent B,No,Add user to distribution list
+INC100083,2026-09-26 13:23,2026-09-29 02:44,P4,Access Request,Portal,Agent C,No,Request access to reporting tool
+INC100099,2026-09-26 16:26,2026-09-27 09:47,P3,Software,Portal,Agent D,No,Install PDF editor
+INC100345,2026-09-26 16:55,2026-09-27 20:11,P3,Access Request,Email,Agent C,No,Request access to reporting tool
+INC100279,2026-09-27 07:06,2026-09-27 21:31,P3,Printing,Portal,Agent A,No,Print jobs stuck in queue
+INC100194,2026-09-27 08:37,,P3,Password / Account Lockout,Portal,Agent A,,MFA prompt not arriving
+INC100248,2026-09-27 09:24,2026-09-27 10:40,P1,Software,Portal,Agent B,No,Spreadsheet app crashes on open
+INC100122,2026-09-27 10:33,2026-09-28 01:37,P2,Password / Account Lockout,Phone,Agent C,No,"Password expired, cannot sign in"
+INC100290,2026-09-27 11:01,2026-09-27 23:31,P3,Software,Portal,Agent D,No,Spreadsheet app crashes on open
+INC100407,2026-09-27 12:27,2026-10-01 03:19,P3,Password / Account Lockout,Phone,Agent C,No,Locked out after password change
+INC100271,2026-09-27 16:47,2026-09-27 20:54,P2,Password / Account Lockout,Email,Agent C,No,"Password expired, cannot sign in"
+INC100068,2026-09-27 17:45,2026-09-29 00:02,P4,Access Request,Portal,Agent A,No,Need access to shared drive
+INC100242,2026-09-28 07:19,2026-09-29 05:04,P3,Password / Account Lockout,Portal,Agent D,No,MFA prompt not arriving
+INC100405,2026-09-28 07:43,2026-09-28 08:20,P2,Password / Account Lockout,Chat,Agent B,Yes,Locked out after password change
+INC100037,2026-09-28 08:28,2026-09-29 20:42,P3,Access Request,Email,Agent B,No,Need access to shared drive
+INC100017,2026-09-28 09:04,2026-09-28 09:43,P3,Access Request,Chat,Agent C,Yes,Add user to distribution list
+INC100336,2026-09-28 10:24,2026-09-29 18:42,P3,Password / Account Lockout,Chat,Agent A,No,Locked out after password change
+INC100049,2026-09-28 14:11,2026-09-30 22:47,P4,Software,Email,Agent D,No,Install PDF editor
+INC100298,2026-09-29 07:21,2026-09-29 11:18,P2,Password / Account Lockout,Phone,Agent D,No,MFA prompt not arriving
+INC100064,2026-09-29 07:46,2026-09-30 12:45,P3,Access Request,Portal,Agent B,No,Need access to shared drive
+INC100372,2026-09-29 08:36,2026-09-30 05:15,P3,Hardware,Email,Agent A,No,Second monitor not detected
+INC100065,2026-09-29 10:18,2026-09-29 15:38,P3,Access Request,Portal,Agent B,No,Need access to shared drive
+INC100011,2026-09-29 13:45,2026-09-30 02:24,P3,Printing,Portal,Agent B,No,Printer offline
+INC100285,2026-09-29 15:26,2026-09-30 10:53,P3,Hardware,Portal,Agent C,No,Laptop will not power on
+INC100078,2026-09-29 16:49,2026-10-04 00:03,P4,Password / Account Lockout,Email,Agent A,No,Locked out after password change
+INC100238,2026-09-30 07:12,2026-09-30 15:09,P3,Network,Email,Agent C,No,Cannot reach intranet site
+INC100084,2026-09-30 11:39,2026-10-01 21:06,P4,Access Request,Portal,Agent B,No,Request access to reporting tool
+INC100299,2026-09-30 12:00,2026-10-03 17:16,P4,Software,Phone,Agent D,No,Install PDF editor
+INC100057,2026-09-30 12:02,2026-09-30 12:52,P3,Password / Account Lockout,Phone,Agent A,Yes,"Password expired, cannot sign in"
+INC100044,2026-09-30 17:44,2026-10-01 06:55,P3,Password / Account Lockout,Portal,Agent A,No,"Password expired, cannot sign in"
+INC100276,2026-10-01 11:48,2026-10-02 08:38,P3,Password / Account Lockout,Email,Agent D,No,"Password expired, cannot sign in"
+INC100254,2026-10-01 14:34,2026-10-02 07:09,P3,Software,Email,Agent D,No,VPN client error 809
+INC100151,2026-10-01 14:41,2026-10-01 15:17,P3,Access Request,Chat,Agent A,Yes,Need access to shared drive
+INC100347,2026-10-01 16:49,2026-10-01 17:24,P2,Password / Account Lockout,Phone,Agent C,Yes,MFA prompt not arriving
+INC100358,2026-10-02 07:16,2026-10-03 12:10,P4,Hardware,Phone,Agent D,No,Laptop will not power on
+INC100190,2026-10-02 07:36,2026-10-05 01:52,P4,Password / Account Lockout,Portal,Agent C,No,"Password expired, cannot sign in"
+INC100072,2026-10-02 10:46,2026-10-02 11:37,P3,Password / Account Lockout,Phone,Agent B,Yes,Locked out after password change
+INC100075,2026-10-02 13:59,2026-10-03 10:58,P4,Network,Portal,Agent B,No,Slow connection on floor 3
+INC100280,2026-10-03 07:36,2026-10-03 08:01,P3,Password / Account Lockout,Phone,Agent C,Yes,Locked out after password change
+INC100001,2026-10-03 09:26,2026-10-03 09:59,P2,Access Request,Phone,Agent B,Yes,Need access to shared drive
+INC100413,2026-10-03 10:42,2026-10-06 18:19,P4,Password / Account Lockout,Portal,Agent A,No,MFA prompt not arriving
+INC100180,2026-10-03 11:36,2026-10-04 00:05,P3,Access Request,Portal,Agent A,No,Request access to reporting tool
+INC100036,2026-10-03 11:43,2026-10-05 04:20,P3,Password / Account Lockout,Portal,Agent B,No,Locked out after password change
+INC100029,2026-10-03 15:55,2026-10-04 10:51,P3,Hardware,Portal,Agent B,No,Docking station not charging
+INC100265,2026-10-03 16:20,2026-10-05 03:02,P4,Password / Account Lockout,Email,Agent D,No,Locked out after password change
+INC100103,2026-10-03 16:27,2026-10-05 20:08,P4,Password / Account Lockout,Portal,Agent C,No,MFA prompt not arriving
+INC100183,2026-10-04 07:21,2026-10-04 07:34,P3,Password / Account Lockout,Chat,Agent B,Yes,Locked out after password change
+INC100317,2026-10-04 07:24,2026-10-05 07:31,P4,Hardware,Phone,Agent B,No,Second monitor not detected
+INC100107,2026-10-04 08:06,2026-10-04 08:51,P2,Access Request,Phone,Agent C,Yes,Add user to distribution list
+INC100118,2026-10-04 10:39,2026-10-09 11:44,P4,Access Request,Chat,Agent A,No,Need access to shared drive
+INC100318,2026-10-04 15:57,2026-10-05 10:25,P3,Printing,Email,Agent C,No,Print jobs stuck in queue
+INC100039,2026-10-05 07:41,2026-10-05 15:51,P2,Printing,Portal,Agent B,No,Scan to email not working
+INC100378,2026-10-05 09:45,2026-10-06 09:12,P4,Access Request,Email,Agent B,No,Need access to shared drive
+INC100374,2026-10-05 10:18,,P2,Password / Account Lockout,Phone,Agent B,,MFA prompt not arriving
+INC100155,2026-10-05 10:24,2026-10-06 22:56,P4,Software,Portal,Agent A,No,Spreadsheet app crashes on open
+INC100235,2026-10-05 17:40,2026-10-06 14:56,P3,Password / Account Lockout,Portal,Agent D,No,Locked out after password change
+INC100188,2026-10-06 07:16,2026-10-06 17:51,P3,Printing,Email,Agent B,No,Printer offline
+INC100016,2026-10-06 08:12,2026-10-06 08:32,P3,Password / Account Lockout,Chat,Agent C,Yes,MFA prompt not arriving
+INC100245,2026-10-06 10:01,2026-10-07 11:25,P4,Password / Account Lockout,Portal,Agent B,No,"Password expired, cannot sign in"
+INC100076,2026-10-06 11:29,2026-10-07 04:35,P3,Network,Portal,Agent B,No,Slow connection on floor 3
+INC100376,2026-10-06 13:10,2026-10-06 13:28,P4,Password / Account Lockout,Phone,Agent B,Yes,MFA prompt not arriving
+INC100077,2026-10-06 14:22,2026-10-06 20:02,P3,Password / Account Lockout,Phone,Agent C,No,"Password expired, cannot sign in"
+INC100293,2026-10-06 14:47,2026-10-06 14:54,P4,Password / Account Lockout,Chat,Agent A,Yes,Locked out after password change
+INC100081,2026-10-06 16:42,,P3,Password / Account Lockout,Phone,Agent C,,Locked out after password change
+INC100143,2026-10-06 17:39,2026-10-11 10:43,P4,Network,Portal,Agent B,No,Slow connection on floor 3
+INC100056,2026-10-07 08:32,2026-10-07 12:30,P1,Network,Phone,Agent A,No,Cannot reach intranet site
+INC100088,2026-10-07 09:05,2026-10-09 03:05,P4,Password / Account Lockout,Portal,Agent A,No,Locked out after password change
+INC100162,2026-10-07 09:33,2026-10-07 19:06,P2,Software,Email,Agent C,No,Spreadsheet app crashes on open
+INC100087,2026-10-07 09:58,2026-10-07 15:32,P3,Access Request,Phone,Agent B,No,Need access to shared drive
+INC100167,2026-10-07 17:38,2026-10-09 11:04,P4,Access Request,Portal,Agent C,No,Request access to reporting tool
+INC100334,2026-10-07 17:48,2026-10-09 22:01,P3,Software,Email,Agent C,No,Spreadsheet app crashes on open
+INC100415,2026-10-08 12:30,2026-10-12 06:47,P4,Software,Portal,Agent D,No,VPN client error 809
+INC100208,2026-10-08 14:32,2026-10-13 16:42,P4,Access Request,Email,Agent B,No,Add user to distribution list
+INC100333,2026-10-09 07:02,2026-10-10 05:05,P3,Password / Account Lockout,Portal,Agent C,No,Locked out after password change
+INC100220,2026-10-09 08:26,2026-10-10 02:19,P3,Hardware,Portal,Agent B,No,Docking station not charging
+INC100023,2026-10-09 08:54,2026-10-09 18:08,P2,Software,Portal,Agent D,No,VPN client error 809
+INC100261,2026-10-09 09:30,2026-10-09 17:45,P3,Printing,Email,Agent D,No,Printer offline
+INC100364,2026-10-09 12:27,2026-10-12 22:59,P3,Access Request,Portal,Agent D,No,Add user to distribution list
+INC100319,2026-10-09 13:00,2026-10-10 02:56,P3,Software,Portal,Agent C,No,Spreadsheet app crashes on open
+INC100308,2026-10-09 14:30,2026-10-12 21:58,P3,Software,Email,Agent B,No,Install PDF editor
+INC100156,2026-10-09 15:00,2026-10-10 17:21,P3,Network,Portal,Agent D,No,Cannot reach intranet site
+INC100171,2026-10-09 15:39,2026-10-11 14:20,P4,Network,Email,Agent B,No,Wi-Fi drops in conference room
+INC100216,2026-10-09 15:56,2026-10-09 21:03,P2,Printing,Portal,Agent C,No,Print jobs stuck in queue
+INC100396,2026-10-10 07:26,2026-10-11 11:02,P3,Access Request,Portal,Agent A,No,Add user to distribution list
+INC100346,2026-10-10 08:23,2026-10-10 09:12,P3,Password / Account Lockout,Phone,Agent C,Yes,Locked out after password change
+INC100227,2026-10-10 08:26,2026-10-10 08:50,P3,Printing,Chat,Agent C,Yes,Printer offline
+INC100092,2026-10-10 12:20,2026-10-10 19:27,P2,Access Request,Portal,Agent A,No,Add user to distribution list
+INC100417,2026-10-10 17:05,2026-10-11 00:54,P3,Password / Account Lockout,Email,Agent D,No,MFA prompt not arriving
+INC100091,2026-10-11 12:19,2026-10-13 10:18,P3,Software,Portal,Agent A,No,Spreadsheet app crashes on open
+INC100066,2026-10-11 14:24,2026-10-12 09:34,P3,Printing,Portal,Agent A,No,Printer offline
+INC100198,2026-10-11 16:12,2026-10-12 21:57,P3,Hardware,Chat,Agent C,No,Docking station not charging
+INC100098,2026-10-11 16:24,,P3,Password / Account Lockout,Portal,Agent D,,"Password expired, cannot sign in"
+INC100125,2026-10-12 08:23,2026-10-12 19:29,P4,Access Request,Email,Agent A,No,Request access to reporting tool
+INC100366,2026-10-12 10:46,2026-10-12 15:47,P3,Hardware,Phone,Agent A,No,Second monitor not detected
+INC100119,2026-10-12 10:52,2026-10-13 07:58,P3,Hardware,Portal,Agent B,No,Laptop will not power on
+INC100228,2026-10-12 11:40,2026-10-13 11:18,P3,Software,Portal,Agent B,No,VPN client error 809
+INC100154,2026-10-12 13:55,2026-10-12 18:10,P2,Password / Account Lockout,Portal,Agent C,No,MFA prompt not arriving
+INC100033,2026-10-12 15:45,2026-10-13 00:03,P3,Access Request,Portal,Agent D,No,Request access to reporting tool
+INC100312,2026-10-12 16:40,2026-10-15 07:56,P3,Software,Portal,Agent C,No,Spreadsheet app crashes on open
+INC100199,2026-10-12 16:41,2026-10-16 02:43,P4,Software,Phone,Agent B,No,Install PDF editor
+INC100145,2026-10-12 17:50,2026-10-14 03:52,P4,Password / Account Lockout,Portal,Agent C,No,Locked out after password change
+INC100362,2026-10-13 07:10,2026-10-14 17:37,P4,Password / Account Lockout,Email,Agent A,No,MFA prompt not arriving
+INC100410,2026-10-13 08:50,2026-10-13 20:02,P3,Password / Account Lockout,Portal,Agent B,No,"Password expired, cannot sign in"
+INC100229,2026-10-13 10:46,2026-10-13 11:38,P3,Password / Account Lockout,Phone,Agent D,Yes,MFA prompt not arriving
+INC100246,2026-10-13 16:13,2026-10-14 00:32,P2,Access Request,Portal,Agent C,No,Need access to shared drive
+INC100395,2026-10-13 17:56,2026-10-16 06:50,P3,Software,Email,Agent B,No,Spreadsheet app crashes on open
+INC100142,2026-10-14 09:30,2026-10-14 09:58,P4,Password / Account Lockout,Phone,Agent B,Yes,Locked out after password change
+INC100321,2026-10-14 15:24,2026-10-15 18:50,P4,Software,Portal,Agent B,No,VPN client error 809
+INC100383,2026-10-14 16:21,2026-10-15 16:38,P3,Printing,Chat,Agent B,No,Scan to email not working
+INC100215,2026-10-15 07:40,2026-10-16 11:47,P3,Hardware,Chat,Agent C,No,Docking station not charging
+INC100053,2026-10-15 08:45,2026-10-15 15:45,P3,Printing,Portal,Agent A,No,Print jobs stuck in queue
+INC100086,2026-10-15 10:12,2026-10-16 23:56,P4,Network,Portal,Agent B,No,Wi-Fi drops in conference room
+INC100005,2026-10-15 14:19,2026-10-16 16:16,P3,Access Request,Portal,Agent D,No,Request access to reporting tool
+INC100139,2026-10-16 07:06,2026-10-16 13:24,P4,Hardware,Email,Agent B,No,Second monitor not detected
+INC100409,2026-10-16 08:56,2026-10-17 05:37,P4,Access Request,Portal,Agent B,No,Request access to reporting tool
+INC100226,2026-10-16 10:00,2026-10-16 14:55,P2,Password / Account Lockout,Portal,Agent D,No,"Password expired, cannot sign in"
+INC100243,2026-10-16 10:51,2026-10-17 18:22,P3,Password / Account Lockout,Portal,Agent B,No,MFA prompt not arriving
+INC100370,2026-10-16 11:42,2026-10-17 07:41,P3,Hardware,Portal,Agent B,No,Second monitor not detected
+INC100014,2026-10-16 13:24,2026-10-16 16:38,P2,Password / Account Lockout,Portal,Agent A,No,MFA prompt not arriving
+INC100052,2026-10-16 14:10,2026-10-17 14:24,P3,Password / Account Lockout,Email,Agent D,No,"Password expired, cannot sign in"
+INC100012,2026-10-16 16:07,2026-10-17 12:08,P3,Password / Account Lockout,Portal,Agent B,No,MFA prompt not arriving
+INC100073,2026-10-16 17:18,2026-10-16 17:25,P3,Password / Account Lockout,Chat,Agent D,Yes,Locked out after password change
+INC100256,2026-10-16 17:52,2026-10-22 17:48,P4,Password / Account Lockout,Email,Agent D,No,MFA prompt not arriving
+INC100357,2026-10-17 07:13,2026-10-18 04:16,P3,Software,Portal,Agent B,No,VPN client error 809
+INC100342,2026-10-17 12:16,2026-10-18 07:19,P4,Network,Email,Agent D,No,Wi-Fi drops in conference room
+INC100126,2026-10-17 14:34,2026-10-19 18:46,P4,Software,Chat,Agent B,No,VPN client error 809
+INC100150,2026-10-17 14:38,2026-10-17 14:59,P3,Password / Account Lockout,Phone,Agent D,Yes,MFA prompt not arriving
+INC100259,2026-10-17 15:33,2026-10-18 22:27,P3,Access Request,Email,Agent D,No,Need access to shared drive
+INC100350,2026-10-17 15:52,,P3,Software,Phone,Agent B,,Spreadsheet app crashes on open
+INC100309,2026-10-17 17:34,2026-10-18 09:07,P3,Password / Account Lockout,Portal,Agent C,No,Locked out after password change
+INC100241,2026-10-18 09:42,2026-10-19 05:19,P3,Access Request,Chat,Agent B,No,Add user to distribution list
+INC100204,2026-10-18 11:13,2026-10-20 16:49,P3,Printing,Portal,Agent D,No,Print jobs stuck in queue
+INC100301,2026-10-18 11:33,2026-10-25 03:17,P4,Software,Chat,Agent A,No,VPN client error 809
+INC100104,2026-10-18 12:13,2026-10-19 10:48,P3,Access Request,Portal,Agent D,No,Need access to shared drive
+INC100129,2026-10-18 13:49,2026-10-18 14:23,P3,Printing,Chat,Agent A,Yes,Scan to email not working
+INC100140,2026-10-19 08:26,2026-10-19 19:33,P3,Software,Email,Agent A,No,Install PDF editor
+INC100160,2026-10-19 08:46,2026-10-20 00:41,P3,Software,Email,Agent B,No,Install PDF editor
+INC100030,2026-10-19 11:49,2026-10-21 08:41,P4,Printing,Portal,Agent C,No,Printer offline
+INC100412,2026-10-19 15:34,2026-10-20 06:40,P3,Network,Portal,Agent D,No,Cannot reach intranet site
+INC100217,2026-10-20 08:21,2026-10-21 02:39,P3,Password / Account Lockout,Chat,Agent C,No,MFA prompt not arriving
+INC100379,2026-10-20 11:46,2026-10-22 13:54,P3,Access Request,Portal,Agent D,No,Need access to shared drive
+INC100146,2026-10-20 12:21,2026-10-20 14:08,P1,Hardware,Portal,Agent B,No,Laptop will not power on
+INC100169,2026-10-20 15:59,2026-10-21 14:10,P4,Hardware,Portal,Agent D,No,Docking station not charging
+INC100398,2026-10-20 17:53,2026-10-22 22:42,P3,Software,Chat,Agent A,No,VPN client error 809
+INC100202,2026-10-21 07:01,2026-10-21 10:34,P3,Hardware,Email,Agent C,No,Second monitor not detected
+INC100327,2026-10-21 10:40,2026-10-21 10:47,P4,Password / Account Lockout,Chat,Agent C,Yes,Locked out after password change
+INC100356,2026-10-21 13:39,2026-10-26 06:33,P4,Software,Email,Agent B,No,VPN client error 809
+INC100069,2026-10-21 14:41,2026-10-21 15:12,P3,Password / Account Lockout,Phone,Agent A,Yes,"Password expired, cannot sign in"
+INC100207,2026-10-22 14:08,2026-10-25 00:33,P4,Password / Account Lockout,Portal,Agent A,No,MFA prompt not arriving
+INC100361,2026-10-22 17:13,2026-10-23 02:27,P2,Access Request,Portal,Agent A,No,Request access to reporting tool
+INC100244,2026-10-23 12:03,2026-10-23 23:58,P2,Hardware,Portal,Agent C,No,Laptop will not power on
+INC100282,2026-10-23 12:45,2026-10-23 12:55,P3,Password / Account Lockout,Phone,Agent B,Yes,MFA prompt not arriving
+INC100272,2026-10-23 15:10,2026-10-23 18:26,P2,Hardware,Email,Agent A,No,Second monitor not detected
+INC100219,2026-10-23 17:57,2026-10-24 03:49,P2,Hardware,Portal,Agent A,No,Second monitor not detected
+INC100003,2026-10-24 07:33,2026-10-24 07:45,P2,Printing,Phone,Agent C,Yes,Print jobs stuck in queue
+INC100130,2026-10-24 15:49,2026-10-27 14:45,P4,Password / Account Lockout,Email,Agent C,No,MFA prompt not arriving
+INC100213,2026-10-24 16:49,2026-10-26 00:25,P4,Password / Account Lockout,Portal,Agent A,No,Locked out after password change
+INC100197,2026-10-25 10:48,2026-10-25 11:33,P3,Password / Account Lockout,Phone,Agent D,Yes,MFA prompt not arriving
+INC100310,2026-10-25 11:25,2026-10-25 14:11,P3,Software,Portal,Agent D,No,Spreadsheet app crashes on open
+INC100267,2026-10-25 11:58,2026-10-26 02:22,P3,Hardware,Phone,Agent A,No,Laptop will not power on
+INC100314,2026-10-25 14:41,2026-10-26 11:41,P4,Printing,Portal,Agent A,No,Print jobs stuck in queue
+INC100331,2026-10-26 07:26,2026-10-27 05:40,P4,Access Request,Email,Agent B,No,Request access to reporting tool
+INC100189,2026-10-26 08:04,2026-10-27 15:53,P4,Network,Phone,Agent B,No,Cannot reach intranet site
+INC100027,2026-10-26 09:30,2026-10-26 09:51,P3,Password / Account Lockout,Phone,Agent D,Yes,Locked out after password change
+INC100231,2026-10-26 10:49,,P4,Password / Account Lockout,Email,Agent B,,"Password expired, cannot sign in"
+INC100164,2026-10-26 12:16,2026-10-27 11:20,P3,Access Request,Portal,Agent C,No,Add user to distribution list
+INC100236,2026-10-26 13:27,2026-10-26 21:30,P3,Password / Account Lockout,Portal,Agent B,No,MFA prompt not arriving
+INC100225,2026-10-26 14:47,2026-10-27 00:44,P2,Printing,Email,Agent D,No,Print jobs stuck in queue
+INC100368,2026-10-26 15:16,2026-10-27 01:32,P3,Password / Account Lockout,Portal,Agent C,No,Locked out after password change
+INC100152,2026-10-26 17:41,2026-10-27 13:06,P4,Software,Phone,Agent B,No,Spreadsheet app crashes on open
+INC100222,2026-10-27 07:11,2026-10-27 17:27,P3,Software,Email,Agent A,No,Install PDF editor
+INC100109,2026-10-27 07:15,2026-10-27 08:26,P1,Password / Account Lockout,Portal,Agent C,No,MFA prompt not arriving
+INC100060,2026-10-27 09:55,2026-10-28 03:01,P3,Software,Portal,Agent C,No,Install PDF editor
+INC100093,2026-10-27 12:08,2026-10-27 15:48,P2,Software,Portal,Agent D,No,Install PDF editor
+INC100322,2026-10-27 13:44,2026-10-27 14:10,P3,Printing,Phone,Agent A,Yes,Printer offline
+INC100359,2026-10-27 14:15,2026-10-27 20:33,P3,Access Request,Portal,Agent A,No,Need access to shared drive
+INC100166,2026-10-27 17:28,2026-11-02 09:01,P4,Software,Portal,Agent D,No,Spreadsheet app crashes on open
+INC100278,2026-10-28 10:27,2026-10-28 17:43,P3,Software,Portal,Agent A,No,Spreadsheet app crashes on open
+INC100377,2026-10-28 12:44,2026-10-28 13:48,P2,Access Request,Portal,Agent D,No,Need access to shared drive
+INC100349,2026-10-28 13:49,2026-10-30 08:26,P3,Network,Portal,Agent D,No,Slow connection on floor 3
+INC100223,2026-10-28 16:50,2026-10-29 03:26,P3,Password / Account Lockout,Email,Agent A,No,MFA prompt not arriving
+INC100117,2026-10-29 10:49,2026-10-29 22:35,P3,Password / Account Lockout,Portal,Agent B,No,"Password expired, cannot sign in"
+INC100247,2026-10-29 13:53,2026-10-31 07:24,P4,Access Request,Portal,Agent C,No,Add user to distribution list
+INC100408,2026-10-29 14:42,2026-10-29 16:40,P1,Password / Account Lockout,Portal,Agent D,No,"Password expired, cannot sign in"
+INC100111,2026-10-29 17:25,2026-10-30 13:36,P3,Software,Portal,Agent D,No,VPN client error 809
+INC100203,2026-10-30 08:36,2026-10-30 23:23,P4,Password / Account Lockout,Chat,Agent D,No,Locked out after password change
+INC100328,2026-10-30 08:52,,P2,Password / Account Lockout,Portal,Agent C,,Locked out after password change
+INC100329,2026-10-30 10:05,2026-10-31 20:05,P4,Printing,Email,Agent D,No,Printer offline
+INC100384,2026-10-30 10:09,2026-10-31 06:56,P3,Software,Chat,Agent D,No,Spreadsheet app crashes on open
+INC100061,2026-10-30 11:09,2026-10-31 08:49,P3,Access Request,Portal,Agent D,No,Add user to distribution list
+INC100343,2026-10-30 12:17,2026-11-03 11:55,P4,Hardware,Email,Agent C,No,Laptop will not power on
+INC100414,2026-10-30 15:15,2026-11-01 14:59,P3,Network,Email,Agent C,No,Wi-Fi drops in conference room
+INC100158,2026-10-31 07:02,2026-10-31 07:49,P2,Access Request,Chat,Agent C,Yes,Add user to distribution list
+INC100289,2026-10-31 07:02,2026-11-01 03:32,P3,Password / Account Lockout,Portal,Agent B,No,Locked out after password change
+INC100200,2026-10-31 07:04,,P3,Access Request,Portal,Agent B,,Request access to reporting tool
+INC100352,2026-10-31 08:17,2026-10-31 20:55,P3,Access Request,Portal,Agent D,No,Add user to distribution list
+INC100042,2026-10-31 11:34,,P3,Hardware,Portal,Agent C,,Second monitor not detected
+INC100313,2026-10-31 12:55,2026-10-31 17:44,P2,Network,Portal,Agent A,No,Wi-Fi drops in conference room
+INC100031,2026-10-31 13:45,2026-10-31 17:55,P3,Password / Account Lockout,Phone,Agent B,No,"Password expired, cannot sign in"
+INC100026,2026-10-31 15:48,,P4,Access Request,Email,Agent D,,Need access to shared drive
+INC100363,2026-11-01 13:15,2026-11-02 19:58,P4,Network,Chat,Agent A,No,Slow connection on floor 3
+INC100205,2026-11-02 10:00,2026-11-03 02:13,P3,Software,Phone,Agent D,No,Install PDF editor
+INC100400,2026-11-02 11:28,2026-11-02 22:41,P3,Software,Portal,Agent B,No,VPN client error 809
+INC100385,2026-11-03 10:34,2026-11-03 11:15,P3,Password / Account Lockout,Phone,Agent B,Yes,Locked out after password change
+INC100055,2026-11-03 10:37,2026-11-06 10:46,P4,Access Request,Portal,Agent D,No,Request access to reporting tool
+INC100070,2026-11-03 11:11,2026-11-03 11:20,P3,Password / Account Lockout,Chat,Agent D,Yes,"Password expired, cannot sign in"
+INC100034,2026-11-03 13:15,,P3,Access Request,Email,Agent B,,Request access to reporting tool
+INC100144,2026-11-03 17:18,2026-11-04 06:00,P3,Password / Account Lockout,Portal,Agent D,No,"Password expired, cannot sign in"
+INC100163,2026-11-04 07:42,2026-11-06 22:46,P4,Password / Account Lockout,Email,Agent B,No,"Password expired, cannot sign in"
+INC100074,2026-11-04 09:21,2026-11-06 00:13,P4,Access Request,Chat,Agent D,No,Need access to shared drive
+INC100181,2026-11-04 10:44,2026-11-04 12:19,P2,Software,Phone,Agent B,No,Install PDF editor
+INC100324,2026-11-04 11:00,2026-11-06 21:02,P3,Software,Portal,Agent D,No,Spreadsheet app crashes on open
+INC100159,2026-11-04 11:53,2026-11-04 19:07,P2,Password / Account Lockout,Portal,Agent D,No,MFA prompt not arriving
+INC100124,2026-11-04 12:53,2026-11-06 12:54,P4,Printing,Email,Agent D,No,Printer offline
+INC100046,2026-11-04 14:28,2026-11-11 23:15,P4,Password / Account Lockout,Email,Agent B,No,MFA prompt not arriving
+INC100009,2026-11-04 17:34,2026-11-07 10:36,P4,Access Request,Portal,Agent C,No,Need access to shared drive
+INC100391,2026-11-05 08:01,2026-11-05 19:05,P3,Password / Account Lockout,Portal,Agent C,No,Locked out after password change
+INC100212,2026-11-05 11:08,2026-11-06 01:48,P3,Access Request,Email,Agent B,No,Request access to reporting tool
+INC100251,2026-11-05 11:10,2026-11-05 23:28,P3,Hardware,Portal,Agent D,No,Laptop will not power on
+INC100006,2026-11-05 11:36,2026-11-05 14:51,P2,Hardware,Email,Agent D,No,Laptop will not power on
+INC100332,2026-11-06 09:48,2026-11-08 02:10,P4,Password / Account Lockout,Phone,Agent B,No,MFA prompt not arriving
+INC100375,2026-11-06 11:12,,P4,Password / Account Lockout,Phone,Agent A,,Locked out after password change
+INC100284,2026-11-06 11:20,2026-11-07 17:14,P3,Software,Portal,Agent D,No,VPN client error 809
+INC100195,2026-11-06 11:46,2026-11-07 07:30,P3,Password / Account Lockout,Email,Agent A,No,MFA prompt not arriving
+INC100010,2026-11-06 13:01,2026-11-08 08:41,P4,Access Request,Portal,Agent D,No,Add user to distribution list
+INC100135,2026-11-06 13:04,2026-11-09 03:57,P3,Software,Email,Agent B,No,VPN client error 809
+INC100133,2026-11-06 13:07,2026-11-06 13:55,P2,Password / Account Lockout,Chat,Agent A,Yes,"Password expired, cannot sign in"
+INC100297,2026-11-06 15:43,2026-11-07 04:18,P3,Printing,Phone,Agent A,No,Scan to email not working
+INC100411,2026-11-06 16:27,2026-11-08 11:08,P4,Hardware,Chat,Agent A,No,Laptop will not power on
+INC100344,2026-11-06 17:54,2026-11-08 06:16,P3,Hardware,Phone,Agent C,No,Laptop will not power on
+INC100393,2026-11-07 08:40,2026-11-07 09:18,P4,Printing,Phone,Agent D,Yes,Printer offline
+INC100354,2026-11-07 09:50,2026-11-09 01:02,P4,Software,Portal,Agent C,No,Spreadsheet app crashes on open
+INC100094,2026-11-07 10:41,2026-11-11 17:43,P4,Access Request,Portal,Agent D,No,Need access to shared drive
+INC100186,2026-11-07 12:13,2026-11-07 22:57,P3,Access Request,Portal,Agent B,No,Need access to shared drive
+INC100035,2026-11-07 13:01,2026-11-08 03:07,P3,Network,Chat,Agent D,No,Cannot reach intranet site
+INC100047,2026-11-07 16:20,2026-11-13 00:34,P4,Network,Phone,Agent B,No,Wi-Fi drops in conference room
+INC100283,2026-11-08 08:19,2026-11-12 02:38,P3,Access Request,Portal,Agent C,No,Need access to shared drive
+INC100161,2026-11-08 15:35,2026-11-09 17:03,P3,Password / Account Lockout,Portal,Agent B,No,Locked out after password change
+INC100381,2026-11-09 10:03,2026-11-09 20:16,P3,Network,Portal,Agent D,No,Cannot reach intranet site
+INC100022,2026-11-09 10:50,2026-11-09 11:34,P2,Access Request,Phone,Agent D,Yes,Request access to reporting tool
+INC100287,2026-11-09 11:12,2026-11-09 15:18,P3,Printing,Portal,Agent B,No,Print jobs stuck in queue
+INC100147,2026-11-09 12:07,2026-11-10 08:07,P3,Software,Portal,Agent A,No,VPN client error 809
+INC100273,2026-11-10 10:35,2026-11-11 05:04,P4,Network,Email,Agent B,No,Slow connection on floor 3
+INC100105,2026-11-10 11:01,2026-11-10 15:47,P3,Password / Account Lockout,Email,Agent A,No,"Password expired, cannot sign in"
+INC100249,2026-11-10 11:21,2026-11-11 19:19,P3,Software,Portal,Agent C,No,Install PDF editor
+INC100020,2026-11-10 14:05,2026-11-10 14:55,P3,Password / Account Lockout,Chat,Agent C,Yes,Locked out after password change
+INC100266,2026-11-10 14:10,2026-11-12 20:58,P4,Password / Account Lockout,Portal,Agent D,No,Locked out after password change
+INC100210,2026-11-10 17:59,2026-11-10 18:41,P2,Printing,Phone,Agent D,Yes,Scan to email not working
+INC100341,2026-11-11 09:49,,P4,Password / Account Lockout,Email,Agent D,,Locked out after password change
+INC100404,2026-11-11 17:00,2026-11-11 17:10,P3,Access Request,Phone,Agent C,Yes,Add user to distribution list
+INC100304,2026-11-11 17:09,2026-11-13 14:51,P3,Password / Account Lockout,Portal,Agent D,No,MFA prompt not arriving
+INC100353,2026-11-12 07:20,2026-11-14 23:27,P3,Network,Portal,Agent D,No,Slow connection on floor 3
+INC100004,2026-11-12 09:53,2026-11-13 07:55,P3,Password / Account Lockout,Portal,Agent D,No,"Password expired, cannot sign in"
+INC100019,2026-11-12 10:52,2026-11-13 12:11,P4,Software,Phone,Agent A,No,Spreadsheet app crashes on open
+INC100050,2026-11-12 11:24,2026-11-15 09:12,P4,Password / Account Lockout,Portal,Agent A,No,"Password expired, cannot sign in"
+INC100380,2026-11-12 13:34,,P1,Password / Account Lockout,Portal,Agent A,,"Password expired, cannot sign in"
+INC100270,2026-11-12 14:51,2026-11-12 15:13,P3,Access Request,Chat,Agent B,Yes,Need access to shared drive
+INC100079,2026-11-13 08:12,2026-11-13 08:30,P4,Access Request,Chat,Agent D,Yes,Need access to shared drive
+INC100303,2026-11-13 13:12,2026-11-13 13:49,P2,Access Request,Chat,Agent A,Yes,Add user to distribution list
+INC100306,2026-11-13 14:08,2026-11-13 14:57,P4,Password / Account Lockout,Phone,Agent C,Yes,"Password expired, cannot sign in"
+INC100008,2026-11-14 11:27,2026-11-15 23:10,P3,Access Request,Portal,Agent D,No,Request access to reporting tool
+INC100187,2026-11-14 11:31,2026-11-15 05:51,P3,Password / Account Lockout,Portal,Agent C,No,Locked out after password change
+INC100175,2026-11-14 12:50,2026-11-14 18:09,P3,Password / Account Lockout,Portal,Agent D,No,"Password expired, cannot sign in"
+INC100191,2026-11-14 14:14,2026-11-14 14:51,P3,Password / Account Lockout,Phone,Agent C,Yes,Locked out after password change
+INC100371,2026-11-14 16:21,2026-11-14 18:15,P2,Hardware,Phone,Agent A,No,Docking station not charging
+INC100237,2026-11-14 16:28,2026-11-14 17:01,P3,Access Request,Chat,Agent A,Yes,Add user to distribution list
+INC100134,2026-11-15 13:30,2026-11-16 06:35,P3,Software,Email,Agent D,No,Spreadsheet app crashes on open
+INC100137,2026-11-15 14:57,2026-11-15 20:55,P3,Access Request,Portal,Agent D,No,Request access to reporting tool
+INC100323,2026-11-16 08:43,2026-11-18 10:11,P3,Software,Portal,Agent B,No,VPN client error 809
+INC100018,2026-11-16 11:04,2026-11-17 11:15,P4,Access Request,Portal,Agent B,No,Add user to distribution list
+INC100173,2026-11-16 12:01,2026-11-18 23:46,P4,Hardware,Portal,Agent A,No,Laptop will not power on
+INC100260,2026-11-16 15:22,2026-11-16 16:14,P4,Access Request,Chat,Agent D,Yes,Add user to distribution list
+INC100013,2026-11-16 16:01,2026-11-20 01:47,P4,Software,Email,Agent D,No,Spreadsheet app crashes on open
+INC100193,2026-11-16 16:22,2026-11-17 10:01,P2,Software,Phone,Agent B,No,Spreadsheet app crashes on open
+INC100292,2026-11-17 10:12,2026-11-18 01:56,P3,Password / Account Lockout,Email,Agent B,No,MFA prompt not arriving
+INC100274,2026-11-17 13:41,2026-11-19 17:50,P4,Access Request,Email,Agent C,No,Need access to shared drive
+INC100269,2026-11-17 16:00,2026-11-18 05:52,P3,Access Request,Email,Agent B,No,Need access to shared drive
+INC100028,2026-11-18 07:56,2026-11-18 08:28,P3,Password / Account Lockout,Phone,Agent A,Yes,"Password expired, cannot sign in"
+INC100218,2026-11-18 13:32,2026-11-19 05:37,P3,Hardware,Phone,Agent A,No,Second monitor not detected
+INC100032,2026-11-18 14:10,2026-11-19 01:12,P4,Password / Account Lockout,Portal,Agent B,No,MFA prompt not arriving
+INC100149,2026-11-18 15:52,2026-11-18 16:24,P3,Password / Account Lockout,Phone,Agent B,Yes,MFA prompt not arriving
+INC100097,2026-11-18 17:11,2026-11-21 10:23,P4,Password / Account Lockout,Portal,Agent C,No,MFA prompt not arriving
+INC100059,2026-11-18 17:58,2026-11-20 03:54,P4,Access Request,Email,Agent D,No,Request access to reporting tool
+INC100382,2026-11-19 07:37,2026-11-19 23:14,P4,Password / Account Lockout,Portal,Agent B,No,"Password expired, cannot sign in"
+INC100148,2026-11-19 15:54,2026-11-23 01:47,P4,Software,Portal,Agent D,No,VPN client error 809
+INC100095,2026-11-19 16:56,2026-11-26 03:43,P4,Software,Email,Agent B,No,Install PDF editor
+INC100367,2026-11-19 17:23,2026-11-21 06:49,P3,Access Request,Email,Agent A,No,Add user to distribution list
+INC100115,2026-11-20 08:38,,P3,Software,Portal,Agent C,,VPN client error 809
+INC100138,2026-11-20 08:41,2026-11-21 03:09,P3,Password / Account Lockout,Portal,Agent B,No,MFA prompt not arriving
+INC100294,2026-11-20 09:22,2026-11-20 09:47,P3,Access Request,Phone,Agent D,Yes,Request access to reporting tool
+INC100255,2026-11-20 09:42,2026-11-23 23:40,P4,Printing,Email,Agent D,No,Scan to email not working
+INC100386,2026-11-20 10:18,2026-11-20 12:27,P2,Software,Portal,Agent D,No,Install PDF editor
+INC100051,2026-11-20 11:08,2026-11-20 16:49,P3,Software,Email,Agent B,No,Spreadsheet app crashes on open
+INC100239,2026-11-20 13:21,2026-11-21 20:31,P3,Software,Phone,Agent D,No,Install PDF editor
+INC100141,2026-11-20 17:50,2026-11-20 22:50,P3,Software,Portal,Agent B,No,Install PDF editor
+INC100340,2026-11-21 07:24,2026-11-21 08:07,P4,Access Request,Phone,Agent B,Yes,Need access to shared drive
+INC100080,2026-11-21 09:34,2026-11-24 03:11,P4,Password / Account Lockout,Portal,Agent C,No,"Password expired, cannot sign in"
+INC100116,2026-11-21 11:52,2026-11-22 00:23,P3,Software,Email,Agent C,No,Install PDF editor
+INC100365,2026-11-21 11:55,2026-11-22 02:30,P3,Password / Account Lockout,Portal,Agent B,No,MFA prompt not arriving
+INC100360,2026-11-21 16:05,2026-11-25 01:33,P4,Access Request,Email,Agent D,No,Add user to distribution list
+INC100024,2026-11-22 09:52,2026-11-22 19:34,P2,Hardware,Portal,Agent B,No,Laptop will not power on
+INC100178,2026-11-22 12:10,2026-11-23 23:37,P3,Password / Account Lockout,Portal,Agent D,No,Locked out after password change
+INC100112,2026-11-22 14:16,2026-11-24 19:33,P4,Password / Account Lockout,Portal,Agent A,No,Locked out after password change
+INC100240,2026-11-22 15:41,2026-11-24 14:46,P4,Software,Email,Agent D,No,VPN client error 809
+INC100176,2026-11-23 08:53,2026-11-24 08:31,P3,Network,Chat,Agent B,No,Cannot reach intranet site
+INC100101,2026-11-23 09:02,2026-11-23 16:48,P2,Password / Account Lockout,Email,Agent D,No,"Password expired, cannot sign in"
+INC100351,2026-11-23 14:35,2026-11-25 22:55,P3,Hardware,Phone,Agent B,No,Second monitor not detected
+INC100007,2026-11-24 08:49,2026-11-24 17:27,P3,Software,Phone,Agent D,No,Spreadsheet app crashes on open
+INC100102,2026-11-24 09:18,,P4,Software,Portal,Agent C,,Spreadsheet app crashes on open
+INC100373,2026-11-24 12:29,2026-11-25 09:35,P3,Software,Email,Agent D,No,Spreadsheet app crashes on open
+INC100182,2026-11-24 13:53,2026-11-24 19:57,P3,Network,Email,Agent C,No,Wi-Fi drops in conference room
+INC100211,2026-11-24 16:14,2026-11-27 03:08,P4,Password / Account Lockout,Portal,Agent D,No,"Password expired, cannot sign in"
+INC100185,2026-11-25 07:14,,P4,Hardware,Chat,Agent A,,Second monitor not detected
+INC100402,2026-11-25 11:31,2026-11-25 11:55,P3,Printing,Chat,Agent B,Yes,Scan to email not working
+INC100038,2026-11-25 11:52,2026-11-25 18:39,P3,Password / Account Lockout,Portal,Agent B,No,"Password expired, cannot sign in"
+INC100419,2026-11-25 12:03,2026-11-25 22:46,P2,Password / Account Lockout,Portal,Agent B,No,Locked out after password change
+INC100300,2026-11-25 13:08,,P4,Software,Phone,Agent B,,VPN client error 809
+INC100277,2026-11-25 13:29,2026-11-27 03:54,P4,Software,Phone,Agent A,No,Spreadsheet app crashes on open
+INC100054,2026-11-25 14:42,2026-11-26 17:37,P3,Printing,Chat,Agent C,No,Printer offline
+INC100201,2026-11-25 14:48,,P4,Hardware,Chat,Agent C,,Docking station not charging
+INC100043,2026-11-25 15:31,2026-11-25 15:45,P2,Access Request,Chat,Agent A,Yes,Request access to reporting tool
+INC100295,2026-11-26 07:15,2026-11-27 06:48,P3,Hardware,Email,Agent A,No,Laptop will not power on
+INC100403,2026-11-26 08:06,2026-11-26 18:12,P3,Network,Portal,Agent A,No,Wi-Fi drops in conference room
+INC100082,2026-11-26 08:26,2026-11-26 15:16,P3,Printing,Portal,Agent D,No,Printer offline
+INC100291,2026-11-26 09:33,2026-11-27 12:20,P4,Access Request,Phone,Agent A,No,Request access to reporting tool
+INC100286,2026-11-26 10:32,2026-11-26 10:43,P4,Access Request,Chat,Agent B,Yes,Add user to distribution list
+INC100263,2026-11-26 10:46,2026-11-26 21:12,P4,Hardware,Phone,Agent A,No,Second monitor not detected
+INC100296,2026-11-26 12:59,2026-11-26 19:10,P2,Password / Account Lockout,Chat,Agent B,No,MFA prompt not arriving
+INC100252,2026-11-26 14:03,,P3,Access Request,Portal,Agent B,,Request access to reporting tool
+INC100338,2026-11-27 13:24,,P3,Access Request,Portal,Agent A,,Need access to shared drive
+INC100418,2026-11-27 16:05,,P3,Network,Email,Agent C,,Wi-Fi drops in conference room
+INC100106,2026-11-27 17:14,,P4,Network,Portal,Agent B,,Slow connection on floor 3
